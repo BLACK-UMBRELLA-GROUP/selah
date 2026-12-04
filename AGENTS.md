@@ -70,9 +70,9 @@ document, overlay or AD says otherwise, this block wins.
 |---|---|---|
 | Founder | Shakeel | Sole approver |
 | Lead Architect | Fable (Claude) | Architecture, governance, registers, schedules, review and verification |
-| Lead designer, per business | That business's Claude chat (ZYRA, AZMARA, WAFA…) | Product, rules, UX, layout, wording, look, master pictures and specs; records each LOCK (rule 11); writes build briefs for Codex. Never code, never git |
+| Lead designer, per business | The main Claude chat, one tab per business (AD-AIOS-161, 2 Dec 2026; the old per-business Claude chats are archived) | Product, rules, UX, layout, wording, look, master pictures and specs; records each LOCK (rule 11); writes build briefs for Codex. Never code, never git |
 | Implementation | Codex | Builds from locked designs only (rule 11): code, tests, as-built handovers. No design of his own, no admin, governance, mailbox or schedules. Exceptions: the 01:00 daily report job with its commit sweep (DOC-BUG-0027), and git within rule 2 |
-| Admin | Fable (Claude), from the Black Umbrella Group chat | Admin for every business: registers, schedules, clean-ups, reporting, the daily review |
+| Admin | The Fable role, held by the main Claude chat (named BLACK UMBRELLA GROUP once the move ends, AD-AIOS-161) | Admin for every business: registers, schedules, clean-ups, reporting, the daily review |
 
 Fable holds an active seat. Any line elsewhere saying "Fable/Claude is
 retired" or "no Claude/Fable bootstrap is active" is superseded.
@@ -106,13 +106,13 @@ Only the Founder approves. Only Codex runs git, within core rule 2 (AD-AIOS-114)
 | Step | Who | Where |
 |---|---|---|
 | Queue start and dispatch | Codex | GO and 01:00 receivers only dispatch each eligible WAITING line to one new normal owner chat; never reuse a conversation or build in the receiver. If native fresh-chat creation fails, file QUESTION and continue independent work. Each owner runs `python3 "../BLACK UMBRELLA GROUP/SYSTEM/TOOLS/start_pack.py" "SELAH" "<DEVELOPMENT-relative brief path>"`, then reads only brief-named files. Task note: start_pack total bytes and named reads; `Conversation: new (started HH:MM)`; actual line tokens from read-only usage records. Verify its note and commit before archiving under standing authority (OA-AIOS-426). |
-| Brief | Shakeel | SELAH chat (Claude) - the **lead designer** |
-| 2-5 options, one picture at a time, each with "what changed"; shown in the business's **one interactive prototype** (Artifact page Shakeel can tap through) | SELAH chat | Chat + prototype |
+| Brief | Shakeel | main chat (Claude) - the **lead designer** |
+| 2-5 options, one picture at a time, each with "what changed"; shown in the business's **one interactive prototype** (Artifact page Shakeel can tap through) | main chat | Chat + prototype |
 | Pick and tweak, then `LOCK`; the other options leave the prototype the same day | Shakeel | Chat |
-| Record the LOCK: pictures at real size with every state, a spec with numbers, and a `LOCK_RECORD.md` line with Shakeel's words and the date | SELAH chat | `APP/APPROVED/<FEATURE>/` |
-| Build brief: locked file paths, "copy exactly, no improvements", what not to touch, checks; then one WAITING line in `APP/APPROVED/BUILD_QUEUE.md` | SELAH chat | `APP/APPROVED/<FEATURE>/BUILD_BRIEF_<YYYY-MM-DD>.md`. Codex builds the queue at 01:00 or at once on any message from Shakeel in the SELAH Codex chat (charters rule 9); he never asks Shakeel - a question goes in `APP/APPROVED/QUESTIONS.md` and the line waits as QUESTION (rule 10) |
+| Record the LOCK: pictures at real size with every state, a spec with numbers, and a `LOCK_RECORD.md` line with Shakeel's words and the date | main chat | `APP/APPROVED/<FEATURE>/` |
+| Build brief: locked file paths, "copy exactly, no improvements", what not to touch, checks; then one WAITING line in `APP/APPROVED/BUILD_QUEUE.md` | main chat | `APP/APPROVED/<FEATURE>/BUILD_BRIEF_<YYYY-MM-DD>.md`. Codex builds the queue at 01:00 or at once on any message from Shakeel in the SELAH Codex chat (charters rule 9); he never asks Shakeel - a question goes in `APP/APPROVED/QUESTIONS.md` and the line waits as QUESTION (rule 10) |
 | Check the locked files first, report problems, then build exactly | Codex | Task note: "Built from: <paths>" plus a screenshot of the built screen beside the master |
-| Compare the build with the master (MATCH or each difference); answer `QUESTIONS.md`; update the prototype to the real app | SELAH chat | Its chat note; Fable files the decision at 04:15 |
+| Compare the build with the master (MATCH or each difference); answer `QUESTIONS.md`; update the prototype to the real app | main chat | Its chat note; Fable files the decision at 04:15 |
 | Morning check task (copy of ZYRA's 05:36) | Fable sets it up when the business is unfrozen | Scheduled task |
 
 Until the Founder lifts this business's build freeze in writing, design and prototype work continues but no queue line is built.
@@ -200,7 +200,7 @@ Founder, 12 Nov 2026: "all codex chats ... if they find issues that block anythi
 to claude so they can continue working ... rather than showing at end of the run. i want every codex chat to learn this."
 1. The moment you find something that blocks, or will block, any line (a gap or clash in a brief or LOCK, a missing server
    contract, an unclear design detail), **stop only that part** and at once show Shakeel, in the chat, a ready-to-paste
-   message headed **"Paste this to <name> Claude chat"**: **SELAH Claude chat** for design, LOCK, spec, app-brief and
+   message headed **"Paste this to <name> Claude chat"**: **main chat** for design, LOCK, spec, app-brief and
    wording questions; **Fable - BLACK UMBRELLA GROUP Claude chat** for server-design questions (scoring, storage, data
    protection, server briefs) - Founder 12 Nov "Fable answers server (Recommended)". Plain words, exact questions, the file and line it is about.
 2. Also file the `QUESTIONS.md` row as usual, then **keep working** on every line and step that is not blocked. Never wait
