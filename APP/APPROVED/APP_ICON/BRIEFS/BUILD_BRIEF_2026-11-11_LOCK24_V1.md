@@ -13,6 +13,7 @@ owner: SELAH chat
 **Copy exactly. No improvements. Unclear or conflicting → stop and report (QUESTIONS.md, rule 10).**
 
 Queue line 31. Build after: 30. ROADMAP row: **SELAH's own identity and private delivery acceptance** (not ticked).
+Needs: Founder present - approve the cached `flutter --version` check outside the sandbox when it asks (Stuck fixer 4 Dec 2026: missing Needs line added after the 3 Dec approval timeout, Q20; the phone step 7 still needs its own GO).
 **SELAH is paused (AD-AIOS-131).** This one line is a Founder-named fix ("needs fixing", 11 Nov, then "A · Hold, then fade — LOCK it"); it restarts nothing else.
 
 Why: on the Founder's iPhone the LOCK 23 launch screen shows for ~0.3 s and the app jumps in - it reads as a glitch.
